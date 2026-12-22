@@ -1,0 +1,39 @@
+<jasperReport name="humo" pageWidth="212" pageHeight="842" whenNoDataType="AllSectionsNoDetail" columnWidth="192" leftMargin="10" rightMargin="10" topMargin="10" bottomMargin="10">
+    <dataset name="filas">
+        <field name="cantidad" class="java.lang.String"/>
+        <field name="producto" class="java.lang.String"/>
+    </dataset>
+    <parameter name="data" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+    <parameter name="titulo" class="java.lang.String"/>
+    <parameter name="qr" class="java.lang.String"/>
+    <title height="160">
+        <element kind="textField" x="0" y="0" width="192" height="14" fontSize="9.0" bold="true">
+            <expression><![CDATA[$P{titulo}]]></expression>
+        </element>
+        <element kind="component" x="0" y="20" width="192" height="30">
+            <component kind="table">
+                <datasetRun subDataset="filas">
+                    <dataSourceExpression><![CDATA[$P{data}]]></dataSourceExpression>
+                </datasetRun>
+                <column kind="single" width="40">
+                    <detailCell height="12">
+                        <element kind="textField" x="0" y="0" width="40" height="12" fontSize="7.0" textAdjust="StretchHeight">
+                            <expression><![CDATA[$F{cantidad}]]></expression>
+                        </element>
+                    </detailCell>
+                </column>
+                <column kind="single" width="150">
+                    <detailCell height="12">
+                        <element kind="textField" x="0" y="0" width="150" height="12" fontName="Inter" fontSize="7.0" textAdjust="StretchHeight">
+                            <expression><![CDATA[$F{producto}]]></expression>
+                        </element>
+                    </detailCell>
+                </column>
+            </component>
+        </element>
+        <element kind="image" positionType="Float" x="46" y="55" width="100" height="100" onErrorType="Error">
+            <expression><![CDATA[com.google.zxing.client.j2se.MatrixToImageWriter.toBufferedImage(
+    new com.google.zxing.qrcode.QRCodeWriter().encode($P{qr}, com.google.zxing.BarcodeFormat.QR_CODE, 400, 400))]]></expression>
+        </element>
+    </title>
+</jasperReport>

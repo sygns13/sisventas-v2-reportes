@@ -1,0 +1,21 @@
+{
+ "plantilla": "humo",
+ "parametros": {
+  "titulo": "Ñandú áéíóú S/ 1,234.50",
+  "qr": "20000000001 | FACTURA | FA01-00000016"
+ },
+ "filas": [
+  {
+   "cantidad": "2.0",
+   "producto": "UNIDAD GENERAL PRODUCTO ASDS SAD SADAS GLORIA EDI",
+   "precioUnitario": "11.00",
+   "precioTotal": "22.00"
+  },
+  {
+   "cantidad": "5.0",
+   "producto": "UNIDAD GENERAL PRODUCTO SIN LOTES GLORIA EDI",
+   "precioUnitario": "7.00",
+   "precioTotal": "35.00"
+  }
+ ]
+}

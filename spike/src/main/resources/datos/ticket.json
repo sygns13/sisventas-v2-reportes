@@ -1,0 +1,40 @@
+{
+ "plantilla": "comprobantes/ticketFacturaElectronica",
+ "parametros": {
+  "empr_razonsocial": "EMPRESA SINTETICA 1",
+  "empr_nombrecomercial": "COMERCIAL SINTETICA 1",
+  "empr_direccion": "DIRECCION EMPRESA",
+  "empr_distrito": "HUARAZ",
+  "empr_nroruc": "20000000001",
+  "docu_numero": "FA01-00000016",
+  "docu_fecha": "17/01/2024",
+  "clie_numero": "90000160000",
+  "clie_nombre": "CLIENTE 016",
+  "docu_grabada": "46.61",
+  "docu_inafecta": "0.00",
+  "docu_exonerada": "0.00",
+  "docu_descuento": "0.00",
+  "docu_total": "57.00",
+  "docu_igv": "8.70",
+  "docu_isc": "1.69",
+  "docu_otrostributos": "0.00",
+  "docu_otroscargos": "0.00",
+  "hashcode": "",
+  "urlConsulta": "https://cpe.ejemplo.test",
+  "montoLetra": "CINCUENTA Y SIETE Y 00/100 SOLES"
+ },
+ "filas": [
+  {
+   "cantidad": "2.0",
+   "producto": "UNIDAD GENERAL PRODUCTO ASDS SAD SADAS GLORIA EDI",
+   "precioUnitario": "11.00",
+   "precioTotal": "22.00"
+  },
+  {
+   "cantidad": "5.0",
+   "producto": "UNIDAD GENERAL PRODUCTO SIN LOTES GLORIA EDI",
+   "precioUnitario": "7.00",
+   "precioTotal": "35.00"
+  }
+ ]
+}

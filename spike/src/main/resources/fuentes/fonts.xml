@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fontFamilies>
+    <fontFamily name="Inter">
+        <normal>fuentes/inter/Inter-Regular.ttf</normal>
+        <bold>fuentes/inter/Inter-Bold.ttf</bold>
+        <italic>fuentes/inter/Inter-Italic.ttf</italic>
+        <boldItalic>fuentes/inter/Inter-BoldItalic.ttf</boldItalic>
+        <pdfEncoding>Identity-H</pdfEncoding>
+        <pdfEmbedded>true</pdfEmbedded>
+    </fontFamily>
+</fontFamilies>
